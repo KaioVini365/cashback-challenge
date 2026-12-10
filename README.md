@@ -1,4 +1,4 @@
-# 💰 Sistema de Cashback API
+# Sistema de Cashback API
 
 Um sistema full-stack leve e eficiente para cálculo e registro de cashback. Este projeto foi desenvolvido para demonstrar habilidades sólidas em **Desenvolvimento Web, Integração de APIs e Banco de Dados**, simulando uma regra de negócio real de varejo.
 
